@@ -1,0 +1,68 @@
+# MythRpgGw 設定
+crate:
+  # 開箱動畫步數（越大轉越久）
+  animation-steps: 24
+  # 是否允許用實體鑰匙開箱
+  physical-keys: true
+rpg:
+  # 等級上限
+  max-level: 100
+  # 經驗曲線：升到下一級所需經驗 = base * 目前等級 ^ exponent
+  xp-base: 100
+  xp-exponent: 1.5
+  # 每升一級獲得的屬性點
+  attribute-points-per-level: 3
+  # 轉職冷卻（小時，第一次選職業不受限）
+  class-change-cooldown-hours: 24
+build:
+  # 每 tick 施工方塊數（20 tick = 1 秒）
+  blocks-per-tick: 8
+  # 是否需要材料（創造模式永遠免費）
+  require-materials: true
+  # 自訂模板選區體積上限
+  max-template-volume: 32768
+quest:
+  # 同時進行的任務上限
+  max-active: 5
+war:
+  # 公會戰固定參加公會數（使用者決定先固定 4 個）
+  max-guilds: 4
+  # 至少幾個公會報名才能開戰
+  min-guilds: 2
+  # 每場公會戰時間（分鐘）
+  duration-minutes: 15
+  # 佔領點判定半徑（格）
+  capture-radius: 5
+  # 站在點上幾秒完成佔領（有敵對公會同時在點上會中斷進度）
+  capture-seconds: 10
+  # 每佔領一個點、每秒獲得的分數
+  score-per-second: 1
+  # 擊殺敵對公會成員獲得的分數
+  kill-score: 5
+  # 冠軍公會成員每人獲得的公會戰寶箱鑰匙數量
+  winner-keys: 2
+  # 冠軍公會成員每人獲得的 RPG 經驗
+  winner-xp: 1000
+  # 其他參戰公會成員每人獲得的 RPG 經驗
+  participant-xp: 200
+  # 公會戰進行中是否顯示右側計分板（各公會分數與佔領點歸屬）
+  show-scoreboard: true
+  # 公會戰進行中是否顯示上方血條（剩餘時間與領先公會）
+  show-bossbar: true
+  # 公會是否採邀請制（true 時不能自由 join，要會長／幹部邀請後 accept）
+  invite-only: true
+  # 邀請有效時間（分鐘）
+  invite-expire-minutes: 5
+  # 每個公會成員上限（0 = 不限）
+  max-members: 0
+website:
+  # 是否啟用網站狀態 API（唯讀 JSON，供 goomyth.tw 等網站整合顯示）
+  enabled: true
+  # 綁定位址（預設只開本機，網站同主機用反向代理轉發；不要直接公開）
+  bind: "127.0.0.1"
+  # API 連接埠：http://127.0.0.1:18770/api/status
+  port: 18770
+  # 存取權杖（留空 = 不檢查；要公開到外網前務必設定，請求帶 X-Myth-Token 標頭）
+  token: ""
+  # 允許跨網域讀取的網站來源（例如 https://goomyth.tw；留空 = 不開放跨網域）
+  cors-origin: "https://goomyth.tw"

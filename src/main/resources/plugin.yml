@@ -1,0 +1,37 @@
+name: MythRpgGw
+version: 0.9.0
+main: tw.goomyth.mythrpggw.MythRpgGwPlugin
+api-version: '1.21'
+author: Goomyth
+description: 神話 RPG 核心：玩家等級／職業檔案與原創抽獎箱系統，可與 GuildWars、LuckPerms 搭配。
+folia-supported: true
+commands:
+  myth:
+    description: MythRpgGw 主指令
+    usage: /myth <crate|rpg|reload>
+    aliases: [mythrpggw, mrpg]
+permissions:
+  mythrpggw.crate.open:
+    description: 開啟所有抽獎箱
+    default: true
+  mythrpggw.crate.preview:
+    description: 預覽抽獎箱獎勵
+    default: true
+  mythrpggw.rpg.use:
+    description: 查看自己的 RPG 檔案
+    default: true
+  mythrpggw.class.choose:
+    description: 選擇職業
+    default: true
+  mythrpggw.skill.use:
+    description: 施放職業技能
+    default: true
+  mythrpggw.build.use:
+    description: 使用自動建築
+    default: true
+  mythrpggw.quest.use:
+    description: 接取任務
+    default: true
+  mythrpggw.admin:
+    description: 管理 MythRpgGw（發鑰匙、設定箱子方塊、給經驗、重載）
+    default: op

@@ -1,0 +1,97 @@
+# 職業定義。attributes 為基礎值，growth 為每升一級的成長。
+# skills 的 id 對應程式內的技能效果；unlock-level / mana / cooldown-seconds 可自由調整。
+classes:
+  novice:
+    display-name: "&f新手"
+    description: "剛踏入格陵小鎮的旅人。"
+    icon: WOODEN_SWORD
+    mana-base: 50
+    attributes: {strength: 10, agility: 10, intelligence: 10, vitality: 10}
+    growth: {strength: 0.5, agility: 0.5, intelligence: 0.5, vitality: 0.5}
+    skills:
+      - id: encourage
+        display-name: "&a鼓舞"
+        description: "回復少量生命並提升移動速度。"
+        unlock-level: 1
+        mana: 10
+        cooldown-seconds: 20
+  warrior:
+    display-name: "&c戰士"
+    description: "以力量與體魄守護公會領地的近戰職業。"
+    icon: IRON_SWORD
+    mana-base: 40
+    attributes: {strength: 16, agility: 10, intelligence: 6, vitality: 15}
+    growth: {strength: 1.2, agility: 0.4, intelligence: 0.2, vitality: 1.0}
+    skills:
+      - id: heavy-strike
+        display-name: "&c重擊"
+        description: "對周圍敵人造成範圍傷害並擊退。"
+        unlock-level: 1
+        mana: 15
+        cooldown-seconds: 8
+      - id: war-cry
+        display-name: "&6戰吼"
+        description: "短時間提升自身攻擊與抗性。"
+        unlock-level: 10
+        mana: 25
+        cooldown-seconds: 45
+  ranger:
+    display-name: "&a遊俠"
+    description: "敏捷的遠程獵手，擅長拉開距離。"
+    icon: BOW
+    mana-base: 60
+    attributes: {strength: 11, agility: 17, intelligence: 9, vitality: 11}
+    growth: {strength: 0.7, agility: 1.3, intelligence: 0.4, vitality: 0.6}
+    skills:
+      - id: wind-step
+        display-name: "&a疾風步"
+        description: "向前衝刺並短暫加速。"
+        unlock-level: 1
+        mana: 12
+        cooldown-seconds: 6
+      - id: arrow-volley
+        display-name: "&2散射"
+        description: "一次射出五支箭矢。"
+        unlock-level: 10
+        mana: 30
+        cooldown-seconds: 15
+  mage:
+    display-name: "&b法師"
+    description: "操縱元素之力的智力型職業。"
+    icon: BLAZE_ROD
+    mana-base: 100
+    attributes: {strength: 6, agility: 10, intelligence: 18, vitality: 9}
+    growth: {strength: 0.2, agility: 0.5, intelligence: 1.5, vitality: 0.5}
+    skills:
+      - id: fireball
+        display-name: "&6火球術"
+        description: "發射一顆火球。"
+        unlock-level: 1
+        mana: 20
+        cooldown-seconds: 5
+      - id: frost-nova
+        display-name: "&b冰霜新星"
+        description: "凍結周圍敵人並造成傷害。"
+        unlock-level: 10
+        mana: 35
+        cooldown-seconds: 20
+  priest:
+    display-name: "&e祭司"
+    description: "治癒與守護同伴的支援職業。"
+    icon: GOLDEN_APPLE
+    mana-base: 90
+    attributes: {strength: 8, agility: 10, intelligence: 15, vitality: 12}
+    growth: {strength: 0.4, agility: 0.5, intelligence: 1.1, vitality: 0.8}
+    skills:
+      - id: heal
+        display-name: "&a治癒之光"
+        description: "治癒自己或準星指向的同伴。"
+        unlock-level: 1
+        mana: 25
+        cooldown-seconds: 10
+      - id: holy-shield
+        display-name: "&e神聖護盾"
+        description: "獲得吸收護盾與再生效果。"
+        unlock-level: 10
+        mana: 40
+        cooldown-seconds: 60

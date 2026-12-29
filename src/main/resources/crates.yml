@@ -1,0 +1,83 @@
+# 抽獎箱定義。weight 為相對權重（不必加總到 100）。
+# reward 欄位：display-name / material / amount / weight / rpg-xp / broadcast / commands（%player% 會代入玩家名稱，以主控台執行）
+# rpg-item：填 items.yml 的裝備編號，開箱時會發出該自訂裝備（material 只作展示用）
+crates:
+  novice:
+    display-name: "&a新手寶箱"
+    key-material: TRIPWIRE_HOOK
+    key-name: "&a新手鑰匙"
+    rewards:
+      - id: xp-small
+        display-name: "&f經驗藥水"
+        material: EXPERIENCE_BOTTLE
+        amount: 4
+        weight: 40
+        rpg-xp: 50
+      - id: bread
+        display-name: "&f旅行乾糧"
+        material: BREAD
+        amount: 8
+        weight: 30
+      - id: iron
+        display-name: "&f鐵錠"
+        material: IRON_INGOT
+        amount: 6
+        weight: 20
+      - id: diamond
+        display-name: "&b鑽石"
+        material: DIAMOND
+        amount: 2
+        weight: 8
+        rpg-xp: 200
+      - id: guild-banner
+        display-name: "&6公會戰旗"
+        material: RED_BANNER
+        amount: 1
+        weight: 2
+        rpg-xp: 500
+        broadcast: true
+      - id: azure-blade
+        display-name: "&9蒼藍之刃"
+        material: DIAMOND_SWORD
+        amount: 1
+        weight: 3
+        rpg-item: azure-blade
+        broadcast: true
+  guildwar:
+    display-name: "&6公會戰寶箱"
+    key-material: GOLDEN_SWORD
+    key-name: "&6公會戰鑰匙"
+    rewards:
+      - id: golden-apple
+        display-name: "&e金蘋果"
+        material: GOLDEN_APPLE
+        amount: 2
+        weight: 50
+        rpg-xp: 150
+      - id: netherite-scrap
+        display-name: "&8獄髓碎片"
+        material: NETHERITE_SCRAP
+        amount: 1
+        weight: 35
+        rpg-xp: 300
+      - id: enchanted-apple
+        display-name: "&d附魔金蘋果"
+        material: ENCHANTED_GOLDEN_APPLE
+        amount: 1
+        weight: 15
+        rpg-xp: 800
+        broadcast: true
+      - id: solar-blade
+        display-name: "&6曜日之劍"
+        material: NETHERITE_SWORD
+        amount: 1
+        weight: 4
+        rpg-item: solar-blade
+        broadcast: true
+      - id: dragonheart-blade
+        display-name: "&4龍心魔劍"
+        material: NETHERITE_SWORD
+        amount: 1
+        weight: 1
+        rpg-item: dragonheart-blade
+        broadcast: true

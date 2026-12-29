@@ -1,0 +1,51 @@
+# Boss 定義。用 /myth boss spawn <id> 在管理員位置召喚。
+# rewards.keys 發給傷害前三名參與者；drop-key 會在 Boss 死亡處掉落實體鑰匙。
+# drop-item 填 items.yml 裝備編號，死亡時依 drop-item-chance 機率（0~1）掉落該裝備。
+bosses:
+  guild-guardian:
+    display-name: "&6公會守衛者"
+    entity: IRON_GOLEM
+    health: 300
+    damage: 14
+    speed: 0.28
+    scale: 1.3
+    equipment:
+      helmet: GOLDEN_HELMET
+      chestplate: IRON_CHESTPLATE
+    rewards:
+      rpg-xp: 1000
+      keys: {guildwar: 1}
+      drop-key: guildwar
+      drop-item: amethyst-chestplate
+      drop-item-chance: 0.5
+  shadow-knight:
+    display-name: "&8影騎士"
+    entity: WITHER_SKELETON
+    health: 220
+    damage: 12
+    speed: 0.34
+    scale: 1.15
+    equipment:
+      helmet: NETHERITE_HELMET
+      chestplate: NETHERITE_CHESTPLATE
+      weapon: NETHERITE_SWORD
+    rewards:
+      rpg-xp: 800
+      keys: {guildwar: 1, novice: 2}
+      drop-key: guildwar
+      drop-item: amethyst-greatsword
+      drop-item-chance: 0.5
+  war-beast:
+    display-name: "&c戰爭巨獸"
+    entity: RAVAGER
+    health: 450
+    damage: 18
+    speed: 0.32
+    scale: 1.25
+    equipment: {}
+    rewards:
+      rpg-xp: 1400
+      keys: {guildwar: 2}
+      drop-key: guildwar
+      drop-item: solar-chestplate
+      drop-item-chance: 0.25

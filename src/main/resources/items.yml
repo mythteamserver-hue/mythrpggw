@@ -1,0 +1,104 @@
+# 自訂裝備定義。修改屬性後用 /myth reload 重新載入，新發出的裝備會套用新數值。
+# rarity 稀有度：common 普通（灰）／rare 稀有（藍）／epic 史詩（紫）／legendary 傳說（金）／mythic 神話（黑紅）
+# attributes 屬性：strength 力量／agility 敏捷／intelligence 智力／vitality 體力，數值可正可負
+# required-level：裝備需求等級，未達等級時屬性不生效
+# enchants：附魔名稱與等級；set：套裝編號（見下方 sets）；lore：自訂說明文字
+items:
+  recruit-sword:
+    display-name: "新兵長劍"
+    material: IRON_SWORD
+    rarity: common
+    required-level: 1
+    attributes: {strength: 2}
+    lore: ["格陵小鎮衛兵的制式長劍。"]
+  recruit-chestplate:
+    display-name: "新兵胸甲"
+    material: IRON_CHESTPLATE
+    rarity: common
+    required-level: 1
+    attributes: {vitality: 2}
+    lore: ["樸實但可靠。"]
+  azure-blade:
+    display-name: "蒼藍之刃"
+    material: DIAMOND_SWORD
+    rarity: rare
+    required-level: 5
+    attributes: {strength: 5, agility: 2}
+    enchants: {sharpness: 2}
+    lore: ["劍身泛著湖水般的藍光。"]
+  azure-helmet:
+    display-name: "蒼藍頭盔"
+    material: DIAMOND_HELMET
+    rarity: rare
+    required-level: 5
+    attributes: {vitality: 4, intelligence: 1}
+    lore: ["戴上後思路格外清晰。"]
+  amethyst-greatsword:
+    display-name: "紫晶巨劍"
+    material: NETHERITE_SWORD
+    rarity: epic
+    required-level: 10
+    attributes: {strength: 10, vitality: 4}
+    enchants: {sharpness: 3}
+    set: amethyst
+    lore: ["紫水晶的力量在劍刃上流動。"]
+  amethyst-chestplate:
+    display-name: "紫晶胸甲"
+    material: NETHERITE_CHESTPLATE
+    rarity: epic
+    required-level: 10
+    attributes: {vitality: 8, intelligence: 4}
+    enchants: {protection: 3}
+    set: amethyst
+    lore: ["Boss 掉落的史詩防具。"]
+  solar-blade:
+    display-name: "曜日之劍"
+    material: NETHERITE_SWORD
+    rarity: legendary
+    required-level: 20
+    attributes: {strength: 16, intelligence: 6}
+    enchants: {sharpness: 5, fire_aspect: 2}
+    set: solar
+    lore: ["公會戰寶箱中的傳說武器。"]
+  solar-chestplate:
+    display-name: "曜日胸甲"
+    material: NETHERITE_CHESTPLATE
+    rarity: legendary
+    required-level: 20
+    attributes: {vitality: 14, strength: 6}
+    enchants: {protection: 4}
+    set: solar
+    lore: ["如太陽般耀眼的金色鎧甲。"]
+  dragonheart-blade:
+    display-name: "龍心魔劍"
+    material: NETHERITE_SWORD
+    rarity: mythic
+    required-level: 30
+    attributes: {strength: 25, agility: 10, intelligence: 10}
+    enchants: {sharpness: 5, fire_aspect: 2, looting: 3}
+    set: dragonheart
+    lore: ["黑紅魔龍之心鍛造的神話武器。", "公會戰勝利者才配擁有。"]
+  dragonheart-chestplate:
+    display-name: "龍心魔鎧"
+    material: NETHERITE_CHESTPLATE
+    rarity: mythic
+    required-level: 30
+    attributes: {vitality: 22, strength: 10, intelligence: 8}
+    enchants: {protection: 4, thorns: 2}
+    set: dragonheart
+    lore: ["魔龍鱗片與黑鐵融合的鎧甲。"]
+
+# 套裝效果：穿戴件數達門檻時，額外獲得屬性加成（數值一樣可以改）
+sets:
+  amethyst:
+    display-name: "紫晶套裝"
+    bonuses:
+      2: {intelligence: 5, vitality: 3}
+  solar:
+    display-name: "曜日套裝"
+    bonuses:
+      2: {strength: 8, vitality: 8}
+  dragonheart:
+    display-name: "龍心套裝"
+    bonuses:
+      2: {strength: 10, agility: 10, intelligence: 10, vitality: 10}

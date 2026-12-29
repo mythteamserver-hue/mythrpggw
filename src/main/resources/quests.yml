@@ -1,0 +1,80 @@
+# 任務定義。type: KILL_MOB / BREAK_BLOCK / OPEN_CRATE / BUILD / KILL_BOSS
+# target 依 type 填怪物種類、方塊材質、寶箱 id、模板 id 或 Boss id；留空代表任意。
+# repeat-cooldown-hours: 0 = 不可重複；>0 = 冷卻後可再接。
+quests:
+  first-hunt:
+    display-name: "&a初次狩獵"
+    description: "擊敗 10 隻殭屍，證明你能在格陵小鎮外生存。"
+    type: KILL_MOB
+    target: ZOMBIE
+    amount: 10
+    required-level: 1
+    repeat-cooldown-hours: 24
+    rewards:
+      rpg-xp: 150
+      keys: {novice: 1}
+  timber:
+    display-name: "&a收集木材"
+    description: "砍伐 16 個橡木原木，為自動建築備料。"
+    type: BREAK_BLOCK
+    target: OAK_LOG
+    amount: 16
+    required-level: 1
+    repeat-cooldown-hours: 24
+    rewards:
+      rpg-xp: 100
+      keys: {novice: 1}
+  stonework:
+    display-name: "&7石材工程"
+    description: "挖掘 32 個石頭。"
+    type: BREAK_BLOCK
+    target: STONE
+    amount: 32
+    required-level: 3
+    repeat-cooldown-hours: 24
+    rewards:
+      rpg-xp: 250
+      keys: {novice: 2}
+  skeleton-patrol:
+    display-name: "&f骷髏巡邏隊"
+    description: "擊敗 8 隻骷髏。"
+    type: KILL_MOB
+    target: SKELETON
+    amount: 8
+    required-level: 5
+    repeat-cooldown-hours: 24
+    rewards:
+      rpg-xp: 400
+      keys: {novice: 2}
+  first-crate:
+    display-name: "&6命運寶箱"
+    description: "開啟任意 1 個寶箱。"
+    type: OPEN_CRATE
+    target: ""
+    amount: 1
+    required-level: 1
+    repeat-cooldown-hours: 0
+    rewards:
+      rpg-xp: 100
+  first-home:
+    display-name: "&a安家落戶"
+    description: "用自動建築完成 1 棟新手小屋。"
+    type: BUILD
+    target: cottage
+    amount: 1
+    required-level: 1
+    repeat-cooldown-hours: 0
+    rewards:
+      rpg-xp: 300
+      keys: {novice: 2}
+  guild-guardian-trial:
+    display-name: "&6公會守衛者試煉"
+    description: "擊敗 Boss「公會守衛者」。"
+    type: KILL_BOSS
+    target: guild-guardian
+    amount: 1
+    required-level: 10
+    repeat-cooldown-hours: 72
+    rewards:
+      rpg-xp: 1500
+      keys: {guildwar: 2}
