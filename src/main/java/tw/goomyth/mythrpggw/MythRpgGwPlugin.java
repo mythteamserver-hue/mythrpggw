@@ -96,6 +96,9 @@ public final class MythRpgGwPlugin extends JavaPlugin implements Listener {
         items.reload();
         war = new WarManager(this);
         link = new tw.goomyth.mythrpggw.link.LinkManager(this);
+        tw.goomyth.mythrpggw.link.ShopSync shopSync = new tw.goomyth.mythrpggw.link.ShopSync(this);
+        shopSync.start();
+        getServer().getPluginManager().registerEvents(shopSync, this);
         webApi = new WebApiServer(this);
         webApi.start();
         xpCurve = readXpCurve();

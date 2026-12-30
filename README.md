@@ -6,7 +6,7 @@ Goomyth 伺服器的 RPG 分支插件：原創抽獎箱系統 + RPG 玩家檔案
 > 本插件為原創實作，功能概念參考市面抽獎箱插件（如 Phoenix Crates）的
 > 使用體驗，但不包含任何第三方程式碼、素材或設定檔。
 
-目前版本：`0.10.0`。目標：Paper 26.3；Java 25 以上；Folia 相容寫法。
+目前版本：`0.11.0`。目標：Paper 26.3；Java 25 以上；Folia 相容寫法。
 
 ## 已實作
 
@@ -127,3 +127,9 @@ const data = await res.json();
 到 goomyth.tw 會員中心（/member/）登入後輸入，即把網站帳號與 Minecraft UUID 綁定。
 `/myth link status` 查詢綁定狀態。需要在 `config.yml` 設定 `website.link-secret`
 （與網站端相同，不要公開），網站端需安裝對應的會員綁定模組。
+
+## 商店同步（0.11.0）
+
+網站商店（/shop）購買 VIP／禮包後，插件每 60 秒（`website.shop-poll-seconds`）
+向網站領取已付款訂單，發放鑰匙、經驗、裝備；VIP 以 `website.vip-command`
+同步 LuckPerms 暫時群組。玩家上線時也會立即同步，離線購買不漏發。

@@ -70,3 +70,7 @@ website:
   link-url: "https://goomyth.tw"
   # 會員綁定共享密鑰（與網站端 goomyth_link_secret 相同；留空 = 停用綁定，不要公開）
   link-secret: ""
+  # 商店同步間隔（秒）：向網站領取已付款訂單獎勵發放給在線玩家
+  shop-poll-seconds: 60
+  # VIP 發放指令（{player}=玩家名、{days}=天數；預設 LuckPerms 暫時群組）
+  vip-command: "lp user {player} parent addtemp vip {days}d"
