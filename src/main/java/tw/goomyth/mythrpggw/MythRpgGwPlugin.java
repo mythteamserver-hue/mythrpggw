@@ -66,6 +66,7 @@ public final class MythRpgGwPlugin extends JavaPlugin implements Listener {
     private BossManager bosses;
     private ItemManager items;
     private WarManager war;
+    private tw.goomyth.mythrpggw.link.LinkManager link;
     private WebApiServer webApi;
     private KeyStore keys;
     private ProfileStore profiles;
@@ -94,6 +95,7 @@ public final class MythRpgGwPlugin extends JavaPlugin implements Listener {
         items = new ItemManager(this);
         items.reload();
         war = new WarManager(this);
+        link = new tw.goomyth.mythrpggw.link.LinkManager(this);
         webApi = new WebApiServer(this);
         webApi.start();
         xpCurve = readXpCurve();
@@ -150,6 +152,7 @@ public final class MythRpgGwPlugin extends JavaPlugin implements Listener {
     public BossManager bosses() { return bosses; }
     public ItemManager items() { return items; }
     public WarManager war() { return war; }
+    public tw.goomyth.mythrpggw.link.LinkManager link() { return link; }
     public WebApiServer webApi() { return webApi; }
 
     /** Class attribute + equipment/set bonus, the value gameplay actually uses. */

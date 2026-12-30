@@ -66,3 +66,7 @@ website:
   token: ""
   # 允許跨網域讀取的網站來源（例如 https://goomyth.tw；留空 = 不開放跨網域）
   cors-origin: "https://goomyth.tw"
+  # 會員綁定：網站網址（玩家 /myth link 向此站申請綁定碼）
+  link-url: "https://goomyth.tw"
+  # 會員綁定共享密鑰（與網站端 goomyth_link_secret 相同；留空 = 停用綁定，不要公開）
+  link-secret: ""

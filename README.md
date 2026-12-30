@@ -6,7 +6,7 @@ Goomyth 伺服器的 RPG 分支插件：原創抽獎箱系統 + RPG 玩家檔案
 > 本插件為原創實作，功能概念參考市面抽獎箱插件（如 Phoenix Crates）的
 > 使用體驗，但不包含任何第三方程式碼、素材或設定檔。
 
-目前版本：`0.9.0`。目標：Paper 26.3；Java 25 以上；Folia 相容寫法。
+目前版本：`0.10.0`。目標：Paper 26.3；Java 25 以上；Folia 相容寫法。
 
 ## 已實作
 
@@ -120,3 +120,10 @@ const data = await res.json();
 ```
 
 輸出為 `target/mythrpggw-0.9.0.jar`，放入 Paper 伺服器 `plugins/` 即可。
+
+## 網站會員綁定（0.10.0）
+
+玩家在遊戲內輸入 `/myth link` 取得 6 位綁定碼（10 分鐘、一次性），
+到 goomyth.tw 會員中心（/member/）登入後輸入，即把網站帳號與 Minecraft UUID 綁定。
+`/myth link status` 查詢綁定狀態。需要在 `config.yml` 設定 `website.link-secret`
+（與網站端相同，不要公開），網站端需安裝對應的會員綁定模組。

@@ -45,6 +45,7 @@ public final class MythCommand implements CommandExecutor, TabCompleter {
             case "boss" -> boss(sender, args);
             case "item" -> item(sender, args);
             case "war" -> war(sender, args);
+            case "link" -> link(sender, args);
             case "rpg" -> rpg(sender, args);
             case "reload" -> reload(sender);
             default -> help(sender);
@@ -65,6 +66,7 @@ public final class MythCommand implements CommandExecutor, TabCompleter {
         sender.sendMessage(Text.prefixed("&e/myth boss list &7- Boss 列表"));
         sender.sendMessage(Text.prefixed("&e/myth item list &7- 自訂裝備列表"));
         sender.sendMessage(Text.prefixed("&e/myth war status|register <公會>|join <公會> &7- 公會戰（固定 4 個公會）"));
+        sender.sendMessage(Text.prefixed("&e/myth link &7- 取得網站會員綁定碼（/myth link status 查綁定）"));
         if (sender.hasPermission("mythrpggw.admin")) {
             sender.sendMessage(Text.prefixed("&c/myth crate givekey <玩家> <寶箱> [數量] [physical]"));
             sender.sendMessage(Text.prefixed("&c/myth crate setblock <寶箱> &7- 把看著的方塊設為寶箱"));
@@ -691,5 +693,18 @@ public final class MythCommand implements CommandExecutor, TabCompleter {
         }
         String prefix = args[args.length - 1].toLowerCase();
         return options.stream().filter(o -> o.toLowerCase().startsWith(prefix)).toList();
+    }
+
+    private boolean link(CommandSender sender, String[] args) {
+        if (!(sender instanceof Player player)) {
+            sender.sendMessage(Text.prefixed("&c只有玩家可以使用會員綁定。"));
+            return true;
+        }
+        if (args.length > 1 && args[1].equalsIgnoreCase("status")) {
+            plugin.link().status(player);
+        } else {
+            plugin.link().requestCode(player);
+        }
+        return true;
     }
 }
